@@ -1,0 +1,9 @@
+{
+  "label": "중급 (Intermediate)",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "slug": "category/intermediate",
+    "description": "LangGraph의 고급 기능과 패턴을 학습합니다."
+  }
+}
